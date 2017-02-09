@@ -1,5 +1,27 @@
 # 登陆与注销
 
+## API/checkAuth.php
+
+检查用户授权情况。若用户授权则返回用户信息
+
+```JSON
+{
+    "result": "success",
+    "userID": "",
+    "userName": "",
+    "userPic": "",
+    "isAdmin": false
+}
+```
+
+否则返回forbidden
+
+```JSON
+{
+    "result": "forbidden"
+}
+```
+
 ## API/authorize.php
 
 跳转到这个页面可以进行登陆授权操作。外部访问会跳转到易班应用回调地址获取参数。易班的应用地址应当设置到该页面上。在获取授权后会跳转到index.html。
