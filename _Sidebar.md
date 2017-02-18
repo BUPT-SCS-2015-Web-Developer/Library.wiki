@@ -9,4 +9,5 @@
 * [书籍查询](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#书籍查询)
     * [isbn](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#apiisbnphp)
 * [借书还书](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#借书还书)
+    * [borrow](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/借书还书#apiborrowphp)
 * [统计信息](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#统计信息)
