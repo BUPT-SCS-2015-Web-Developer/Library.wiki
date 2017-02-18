@@ -7,5 +7,6 @@
     * [书籍信息录入](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#书籍信息录入-apinewbookphp)
     * [编辑书籍信息](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#编辑书籍信息-apieditphp)
 * [书籍查询](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#书籍查询)
+    * [isbn](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#apiisbnphp)
 * [借书还书](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#借书还书)
 * [统计信息](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#统计信息)
