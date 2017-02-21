@@ -12,4 +12,5 @@
     * [borrow](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/借书还书#apiborrowphp)
     * [listmy](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/借书还书#apilistmyphp)
     * [return](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/借书还书#apireturnphp)
-* [统计信息](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/API#统计信息)
+* [统计信息](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/统计信息)
+    * [listAll](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/统计信息#apilistallphp)
