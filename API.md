@@ -48,7 +48,7 @@
 ```JSON
 {
     "result": "succeed, forbidden"
-]
+}
 ```
 
 ---
