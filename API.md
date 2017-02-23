@@ -8,7 +8,7 @@
 
 ```JSON
 {
-    "result": "success",
+    "result": "succeed",
     "userID": "",
     "userName": "",
     "userPic": "",
@@ -31,6 +31,25 @@
 ## API/revoke.php
 
 跳转到这个页面可以进行退出操作。在操作成功后会跳转到提示页面。
+
+## API/login.php
+
+还书用户登录专用接口。仅限https协议。以POST方式发送以下数据：
+
+```JavaScript
+{
+    "userName": "userName",
+    "pwd": "password"
+]
+```
+
+返回以下内容：
+
+```JSON
+{
+    "result": "succeed, forbidden"
+]
+```
 
 ---
 
