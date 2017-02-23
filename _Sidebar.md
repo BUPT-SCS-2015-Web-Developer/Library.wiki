@@ -15,3 +15,4 @@
 * [统计信息](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/统计信息)
     * [listAll](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/统计信息#apilistallphp)
     * [history](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/统计信息#apihistoryphp)
+    * [statics](https://github.com/BUPT-SCS-2015-Web-Developer/Library/wiki/统计信息#apistaticsphp)
