@@ -76,15 +76,15 @@ JSON返回
         "李东博"
     ],
     "pubdate": "2013-6-1",
-    "tags": [
-        "HTML5",
-        "CSS3",
-        "HTML5+CSS3从入门到精通",
-        "Web开发",
-        "技术",
-        "计算机",
-        "前端",
-        "编程"
+    "tags":[
+        {"count":27,"name":"数学","title":"数学"},
+        {"count":21,"name":"数学建模","title":"数学建模"},
+        {"count":14,"name":"数学模型","title":"数学模型"},
+        {"count":3,"name":"模型","title":"模型"},
+        {"count":2,"name":"我的大学教材","title":"我的大学教材"},
+        {"count":2,"name":"教材","title":"教材"},
+        {"count":2,"name":"教材，数学","title":"教材，数学"},
+        {"count":2,"name":"专业","title":"专业"}
     ],
     "origin_title": "",
     "pages": "548",
