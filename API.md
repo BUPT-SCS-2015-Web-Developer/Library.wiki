@@ -38,8 +38,7 @@
 
 ```JavaScript
 {
-    "userName": "userName",
-    "pwd": "password"
+    "token": "token"
 ]
 ```
 
