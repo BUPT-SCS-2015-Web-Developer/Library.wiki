@@ -34,7 +34,7 @@
 
 ## API/login.php
 
-还书用户登录专用接口。仅限https协议。以POST方式发送以下数据：
+还书用户登录专用接口。仅限https协议。以GET方式发送以下数据：
 
 ```JavaScript
 {
